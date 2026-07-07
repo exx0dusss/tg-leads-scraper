@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=69"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "tg-leads-parser"
+version = "0.1.0"
+description = "Public Telegram channel/group lead discovery CLI"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "telethon>=1.44,<2",
+]
+
+[project.scripts]
+tg-leads = "tg_leads_parser.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["tg_leads_parser*"]
